@@ -1,7 +1,7 @@
 # Global Hack Week — Open Source Week
 
 <p align="center">
-  <img src="images/global-hack-week-banner.png" alt="Global Hack Week — Open Source Week banner" width="100%">
+  <img src="global-hack-week-banner.png" alt="Global Hack Week Open Source Week Banner" width="100%">
 </p>
 
 <p align="center">
